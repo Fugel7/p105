@@ -2,7 +2,7 @@
 
 Событие засчитывается, только если в issue есть ссылка на хеш/PR/review и короткое объяснение. Парная интеграция засчитывается обоим, если оба указали один хеш/PR и свою роль.
 
-- [x] атомарные коммиты (по одному от каждого участника): @nickvlasov `a9b596c`; @vdanilyuk `933e036`; @Fugel7 `b5020a4`; @oneza `abc8fee`; @zhiraffik `4c77932`; @soldevvi `2bbbc91`; @joy1135 `4b65fc9`
+- [x] атомарные коммиты (по одному от каждого участника): @nickvlasov1 `a9b596c`; @vdanilyuk `933e036`; @Fugel7 `b5020a4`; @oneza `abc8fee`; @zhiraffik `4c77932`; @soldevvi `2bbbc91`; @joy1135 `4b65fc9`
 - [x] естественный конфликт разрешён: [972dd8ac](https://github.com/Fugel7/p105/commit/972dd8ac27b307faa97e8a8f7d5f279b571a444b), [PR #3](https://github.com/Fugel7/p105/pull/3) — в `index.md` ветки серии 6 сохранены обе правки
 - [ ] найдена внутренняя несогласованность: сценарий и коммит пока не зафиксированы
 - [ ] git bisect: good=<hash>, bad=<hash>, culprit=<hash>
